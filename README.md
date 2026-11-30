@@ -4,7 +4,7 @@
 
 View more details on --> __[Official Web Site](https://site.irext.net)__
 
-Private project group on gitlab --> __[IRext Opensource](https://opensource.irext.net/irext)__
+Project organization on GitHub --> __[IRext Opensource](https://github.com/irext)__
 
 __IRext is an open source Infra Red Remote Control library with encoding and decoding algorithm and remote control databases__
 
@@ -15,13 +15,12 @@ With IRext, you can easily get extremely compressed remote control code from web
 <img src="http://irext-static.oss-cn-hangzhou.aliyuncs.com/architecture.png">
 
 ### __Sub Projects__
-- __[📡 Encoding and Decoding Core Library](http://opensource.irext.net/irext/core)__
-- __[🌧️ Private Cloud (Indexing Service and Admin Console)](http://opensource.irext.net/irext/private-cloud)__
-- __[📙 Decode Examples](http://opensource.irext.net/irext/examples)__
-- __[📦 Java Web and Android API for Remote Code Index](http://opensource.irext.net/irext/index-api)__
-- __[🧰 Offline IR Remote Code Database](http://opensource.irext.net/irext/database)__
-- __[🌈 IRIS Kit](http://opensource.irext.net/irext/iris-kit)__
-- __[🔌 WebCOM Plugin](http://opensource.irext.net/irext/web-com)__
+- __[📡 Encoding and Decoding Core Library](https://github.com/irext/core)__
+- __[🌧️ Private Cloud (Indexing Service and Admin Console)](https://github.com/irext/private-cloud)__
+- __[📙 Decode Examples](https://github.com/irext/examples)__
+- __[📦 Java Web and Android API for Remote Code Index](https://github.com/irext/cloud-sdk)__
+- __[🧰 Offline IR Remote Code Database](https://github.com/irext/database)__
+- __[🌈 IRIS Kit](https://github.com/irext/iris-kit)__
 
 ### IRext
 - All remote control codes are well verified.
